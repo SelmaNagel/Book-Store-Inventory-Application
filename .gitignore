@@ -1,0 +1,19 @@
+ 
+# Eclipse project files
+.project
+.classpath
+.settings/
+.metadata/
+
+# Generated files
+bin/
+lib/
+Libs/
+libs/
+bin/
+target/
+
+# Other temporary or system files
+*.log
+*.jar
+.DS_Store
